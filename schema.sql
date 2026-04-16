@@ -1,6 +1,5 @@
 -- =============================================================
 -- Database System Schema
--- Hand-written SQL — no ORM, no abstractions
 -- =============================================================
 
 PRAGMA foreign_keys = ON;
