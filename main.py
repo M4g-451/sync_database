@@ -1,7 +1,7 @@
 """
 main.py
 ----------
-Giriş Noktası. CLI'yi buradan çalıştır:
+Entry point of the code. Enter cli form here:
     
     python main.py user create alice alice@example.com
     python main.py project create 1 "My Project"
