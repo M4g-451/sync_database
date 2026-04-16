@@ -1,0 +1,11 @@
+{
+  "db_path": "data/app.db",
+  "backup_dir": "backups",
+  "backup_interval": 3600,
+  "backup_retention": 10,
+  "firebase": {
+    "credentials_path": "firebase-credentials.json",
+    "database_url": "https://YOUR_PROJECT.firebaseio.com",
+    "root_key": "db_project"
+  }
+}
